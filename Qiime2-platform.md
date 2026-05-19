@@ -1,6 +1,6 @@
 # Qiime2 platform
 
-
+Quality check following the [Moving Pictures tutorial](https://amplicon-docs.qiime2.org/en/stable/tutorials/moving-pictures/).
 
 ## Quality check
 
@@ -16,4 +16,5 @@ qiime demux summarize --i-data paired-end_helder_2026.qza --o-visualization pair
 
 Use the Qiime2 viewer (`https://view.qiime2.org/`) to upload the QZV artifact and inpect the quality of single or paired-end reads.
 
+The Interactive quality Plot tab is useful to decide which truncation parameters to use in dada2.
 
