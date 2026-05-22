@@ -1,5 +1,7 @@
 # Nextflow pipeline - Ampliseq
 
+Our lab currently employs the [Ampliseq Nextflow workflow](https://github.com/nf-core/ampliseq) for 16S microbiome analyses.
+
 ## Running the Ampliseq pipeline for 16S microbiome analysis
 
 Currently, our lab is using `v2.11.0`, which is associated with `nextflow v23.10.1`:
