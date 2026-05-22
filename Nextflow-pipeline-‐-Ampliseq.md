@@ -10,14 +10,14 @@ Files that are required:
  * `metadata.tsv` - a TSV file with sample name in the first column and additional columns for factors considered in the experiment (e.g., treatment)
  * `samplesheet.tsv` - a TSV file with three columns (sampleID, forwardReads, reverseReads) (or two columns in single-end data)
 
-## Actual Ampliseq run
+### Actual Ampliseq run
 
 Assumming `nextflow v.23.10.1` is active:
 
 `nextflow run nf-core/ampliseq -params-file params.yaml -profile docker -r 2.11.0`
 
 
-## Change nextflow version
+## Changing nextflow version
 
 To update `nextflow` to the most recent version:
 
