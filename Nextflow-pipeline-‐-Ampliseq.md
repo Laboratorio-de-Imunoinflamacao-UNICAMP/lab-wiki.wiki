@@ -29,3 +29,8 @@ Alternatively, we can select a particular version (e.g., 23.10.1):
 
 `nextflow self-update 23.10.1`
 
+
+## Pages to support Ampliseq execution and critical analysis
+
+* [Qiime2 and quality check with demux](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/Qiime2-platform)
+
