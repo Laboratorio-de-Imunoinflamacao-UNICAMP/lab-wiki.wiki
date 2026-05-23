@@ -1,5 +1,7 @@
 # Qiime2 platform
 
+⚠️ If you are not familiar to Unix command-line, check links in the [Guide-to-Unix-Shell-(command‐line-interface)](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/Guide-to-Unix-Shell-(command%E2%80%90line-interface)) page.
+
 Quality check following the [Moving Pictures tutorial](https://amplicon-docs.qiime2.org/en/stable/tutorials/moving-pictures/).
 
 ## Quality check
