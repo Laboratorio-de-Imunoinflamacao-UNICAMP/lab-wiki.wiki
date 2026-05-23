@@ -1,5 +1,7 @@
 # Nextflow pipeline - Ampliseq
 
+⚠️ If you are not familiar to Unix command-line, check links in the [Guide-to-Unix-Shell-(command‐line-interface)](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/Guide-to-Unix-Shell-(command%E2%80%90line-interface)).
+
 Our lab currently employs the [Ampliseq Nextflow workflow](https://github.com/nf-core/ampliseq) for 16S microbiome analyses.
 
 ## Running the Ampliseq pipeline for 16S microbiome analysis
