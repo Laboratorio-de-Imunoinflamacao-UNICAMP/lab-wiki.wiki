@@ -20,3 +20,4 @@ Use the Qiime2 viewer (`https://view.qiime2.org/`) to upload the QZV artifact an
 
 The Interactive quality Plot tab is useful to decide which truncation parameters to use in dada2.
 
+We also recommend inspect each problematic samples (e.g., which have a very low number of reads after nextflow run with default settings) to see if their quality is low. You can use FastQC for this task.
