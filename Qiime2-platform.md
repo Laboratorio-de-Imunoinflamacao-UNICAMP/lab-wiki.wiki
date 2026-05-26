@@ -18,6 +18,6 @@ qiime demux summarize --i-data paired-end_helder_2026.qza --o-visualization pair
 
 Use the Qiime2 viewer (`https://view.qiime2.org/`) to upload the QZV artifact and inpect the quality of single or paired-end reads.
 
-The Interactive quality Plot tab is useful to decide which truncation parameters to use in dada2.
+The Interactive quality Plot tab is useful to decide which truncation parameters to use in dada2 (used by the Nextflow Ampliseq workflow).
 
-We also recommend inspect each problematic samples (e.g., which have a very low number of reads after nextflow run with default settings) to see if their quality is low. You can use FastQC for this task.
+We also recommend inspect each problematic samples (e.g., which have a very low number of reads after nextflow run with default settings) to see if their quality is low. You can use FastQC for this task (Ampliseq also runs FastQC).
