@@ -11,7 +11,7 @@ No prior GitHub experience needed! Follow these simple, step-by-step guides (in 
 * [04. Como enviar arquivos para o GitHub pelo terminal](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/04-Como-enviar-arquivos-para-o-GitHub-pelo-terminal)
 
 
-*Microbiome bioinformatics (by Renato)*
+**Microbiome bioinformatics (by Renato Santos)**
 
  * [Nextflow pipeline - Ampliseq](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/Nextflow-pipeline-%E2%80%90-Ampliseq)
  * [Qiime2 platform](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/Qiime2-platform)
