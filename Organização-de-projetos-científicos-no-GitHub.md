@@ -301,7 +301,7 @@ Indicada para pessoas que desejam enviar arquivos diretamente pelo navegador, se
 
 Consulte a página:
 
-**[[03-Guia-Interface-Web]]**
+**[[[Como enviar arquivos pela interface do GitHub](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/Como-enviar-arquivos-pela-interface-do-GitHub)]]**
 
 ### Opção B — Pelo terminal
 
