@@ -354,3 +354,5 @@ Email: [tahila@unicamp.br](mailto:tahila@unicamp.br)
 ---
 
 *Um repositório científico bem organizado facilita a compreensão, a reutilização e a reprodutibilidade dos resultados de uma publicação.*
+
+Obs.: página criada com o auxílio de ChatGPT e revisada pela autora.
