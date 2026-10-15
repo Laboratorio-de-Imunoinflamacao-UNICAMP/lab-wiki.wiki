@@ -473,3 +473,5 @@ Email: [tahila@unicamp.br](mailto:tahila@unicamp.br)
 ---
 
 *Um README bem elaborado facilita a compreensão, a utilização e a reprodutibilidade dos códigos disponibilizados em uma publicação científica.*
+
+Obs.: página criada com o auxílio de ChatGPT e revisada pela autora.
