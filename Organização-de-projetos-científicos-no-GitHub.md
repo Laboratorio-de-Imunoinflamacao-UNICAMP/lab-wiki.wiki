@@ -246,3 +246,5 @@ Email: [tahila@unicamp.br](mailto:tahila@unicamp.br)
 ---
 
 *O objetivo é disponibilizar os materiais computacionais de cada publicação de forma organizada, acessível e suficiente para que outros pesquisadores compreendam e reproduzam as análises.*
+
+Obs.: página criada com o auxílio de ChatGPT e revisada pela autora.
