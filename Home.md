@@ -2,8 +2,8 @@ Welcome to the lab-wiki!
 
 Here, you will find instructions about how to deal wh GitHub and how to publish your prokects here
 
-**Are you here only to publish your projects to publication?**
-**So, read these very simple guides about how to do that:**
+**Want to share your scripts and analyses on GitHub as part of a scientific publication?
+No prior GitHub experience needed! Follow these simple, step-by-step guides (in PT):**
 
 * [01. Organização de projetos científicos no GitHub](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/01-Organizacao-de-projetos-cientificos-no-GitHub)
 * [02. Como preparar um README para projetos científicos](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/02-Como-preparar-um-README-para-projetos-cientificos)
