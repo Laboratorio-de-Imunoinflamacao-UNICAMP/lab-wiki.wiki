@@ -82,7 +82,7 @@ Marque a opção:
 
 **Add a README file**
 
-O README será utilizado posteriormente para apresentar o projeto (veja na página ["Como preparar um README para projetos científicos"](url) ).
+O README será utilizado posteriormente para apresentar o projeto (veja na página ["Como preparar um README para projetos científicos"](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/Como-preparar-um-README-para-projetos-cient%C3%ADficos) ).
 
 Finalmente, clique em:
 
@@ -245,7 +245,7 @@ O README é o documento exibido automaticamente na página inicial do repositór
 
 Ele deve apresentar o projeto e explicar como utilizar os materiais disponibilizados.
 
-Veja a página ["Como preparar um README para projetos científicos"](url) para preparar seu README.
+Veja a página ["Como preparar um README para projetos científicos"](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/Como-preparar-um-README-para-projetos-cient%C3%ADficos) para preparar seu README.
 
 ---
 
