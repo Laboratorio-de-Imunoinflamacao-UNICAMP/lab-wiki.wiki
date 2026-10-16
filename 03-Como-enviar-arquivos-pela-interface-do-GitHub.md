@@ -235,7 +235,7 @@ O GitHub permite enviar até 100 arquivos por operação pela interface web, com
 
 Para arquivos maiores ou muitos arquivos, recomenda-se utilizar o terminal ou solicitar orientação.
 
-Consulte: **[[02-Guia-Terminal]]**
+Consulte: [04. Como enviar arquivos para o GitHub pelo terminal](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/04-Como-enviar-arquivos-para-o-GitHub-pelo-terminal)
 
 ---
 
