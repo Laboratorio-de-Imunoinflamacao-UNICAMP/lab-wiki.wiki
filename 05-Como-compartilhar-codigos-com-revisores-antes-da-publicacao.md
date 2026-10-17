@@ -66,7 +66,7 @@ Recomendamos que o repositório contenha um README que explique o objetivo do pr
 
 Consulte nosso tutorial:
 
-**[Como preparar um README para projetos científicos](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/Como-preparar-um-README-para-projetos-cientificos)**
+**[Como preparar um README para projetos científicos](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/02-Como-preparar-um-README-para-projetos-cientificos)**
 
 
 ---
@@ -119,4 +119,14 @@ Se isso acontecer, solicite a autorização de um dos responsáveis pela organiz
 
 **Não é necessário transferir o repositório para uma conta pessoal nem tornar o pesquisador Owner da organização.**
 
-O
+---
+## Contato
+
+**Tahila Andrighetti**  
+Pesquisadora de Pós-Doutorado | Bioinformática  
+Laboratório de Imunoinflamação | UNICAMP
+
+**E-mail:** [tahila@unicamp.br](mailto:tahila@unicamp.br)  
+**E-mail alternativo:** [tahilaandrighetti@gmail.com](mailto:tahilaandrighetti@gmail.com)
+
+*Este guia foi elaborado por Tahila Andrighetti com o auxílio do ChatGPT (OpenAI), e seu conteúdo foi revisado e adaptado pela autora.*
