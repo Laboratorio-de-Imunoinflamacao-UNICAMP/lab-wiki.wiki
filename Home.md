@@ -9,6 +9,7 @@ No prior GitHub experience needed! Follow these simple, step-by-step guides (in 
 * [02. Como preparar um README para projetos científicos](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/02-Como-preparar-um-README-para-projetos-cientificos)
 * [03. Como enviar arquivos pela interface do GitHub](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/03-Como-enviar-arquivos-pela-interface-do-GitHub)
 * [04. Como enviar arquivos para o GitHub pelo terminal](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/04-Como-enviar-arquivos-para-o-GitHub-pelo-terminal)
+* [05. Como compartilhar códigos com revisores antes da publicação (Anonymous GitHub)](https://github.com/Laboratorio-de-Imunoinflamacao-UNICAMP/lab-wiki/wiki/05-Como-compartilhar-codigos-com-revisores-antes-da-publicacao)
 
 
 **Microbiome bioinformatics (by Renato Santos)**
